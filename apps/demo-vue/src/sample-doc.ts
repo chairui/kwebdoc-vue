@@ -72,13 +72,61 @@ export function isSampleForced(hash = window.location.hash): boolean {
   }
 }
 
+const SAMPLE_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+
+// GitHub Pages / 部分 CDN 对 1MB+ 二进制文件的响应体可能长时间挂起（响应头已 200，
+// 但 res.blob() 永不完成）。因此改为：宣传页加载时后台预取到内存，点击按钮时直接使用
+// 内存副本，不发起新的网络请求；并对每次下载加超时 + 重试，避免静默卡死。
+let sampleBlobCache: Blob | null = null
+let sampleLoadPromise: Promise<Blob> | null = null
+
+async function downloadSampleBlob(timeoutMs = 15000): Promise<Blob> {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(SAMPLE_URL, { cache: 'no-store', signal: controller.signal })
+    if (!res.ok) throw new Error(`无法获取 ${SAMPLE_URL}（HTTP ${res.status}）`)
+    const blob = await res.blob()
+    if (!blob || !blob.size) throw new Error('示例文件内容为空')
+    return blob
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+/** 宣传页加载即后台预取；失败自动重试一次，失败后清空句柄以便下次点击重新尝试。 */
+export function preloadSample(): void {
+  if (sampleBlobCache || sampleLoadPromise) return
+  const task = (async () => {
+    let lastErr: unknown = null
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const blob = await downloadSampleBlob()
+        sampleBlobCache = blob
+        sampleLoadPromise = null
+        return blob
+      } catch (err) {
+        lastErr = err
+        console.warn('[demo] 预加载 sample.docx 失败，准备重试：', err)
+      }
+    }
+    sampleLoadPromise = null
+    throw lastErr instanceof Error ? lastErr : new Error('预加载示例文档失败')
+  })()
+  sampleLoadPromise = task
+  // 后台任务，避免未处理的 rejection
+  task.catch(() => {})
+}
+
+async function getSampleBlob(): Promise<Blob> {
+  if (sampleBlobCache) return sampleBlobCache
+  preloadSample()
+  return sampleLoadPromise!
+}
+
 export async function fetchSampleFile(): Promise<File> {
-  const res = await fetch(SAMPLE_URL, { cache: 'no-cache' })
-  if (!res.ok) throw new Error(`无法获取 ${SAMPLE_URL}（HTTP ${res.status}）`)
-  const blob = await res.blob()
-  return new File([blob], 'sample.docx', {
-    type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-  })
+  const blob = await getSampleBlob()
+  return new File([blob], 'sample.docx', { type: SAMPLE_MIME })
 }
 
 // 编辑器组件可能为异步挂载，等待其暴露 importDocx 后再调用
