@@ -9,7 +9,7 @@ import App from './App.vue'
 async function bootstrap() {
   let config = null
   try {
-    const res = await fetch('/config.json', { cache: 'no-cache' })
+    const res = await fetch(`${import.meta.env.BASE_URL}config.json`, { cache: 'no-cache' })
     if (res.ok) config = await res.json()
   } catch (e) { /* 配置缺失时保持默认 */ }
 
