@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tgz
+*.log
+.DS_Store
+.env
+.env.local
+
+# 浏览器测试截图产物：2026-11-29 原 scripts/ 已并入 tests/scripts/，
+# 所有 shot() 输出统一落到 tests/scripts/，不再有仓库根的 scripts/ 截图目录
+tests/scripts/
+playwright-report/
+test-results/
+coverage/
+
+# 本地版本管理用，不发布到仓库
+.changeset/

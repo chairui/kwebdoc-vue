@@ -1,0 +1,107 @@
+/*
+* Remix Icon v4.9.1
+* https://remixicon.com
+* https://github.com/Remix-Design/RemixIcon
+*
+* Copyright RemixIcon.com
+* Released under the Remix Icon License 1.0
+*
+* Date: 2026-01-29
+*/
+
+
+@font-face {
+  font-family: "remixicon";
+  src: url("./fonts/remixicon.woff2") format("woff2");
+  font-display: swap;
+}
+
+/* 图标基类：i 标签默认 italic，必须显式复位，否则图标字形会被斜体变换。
+   官方 remixicon.css 自带这段，拆分后自动提取的精简版曾漏掉。 */
+[class^="ri-"],
+[class*=" ri-"] {
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  -webkit-font-smoothing: antialiased;
+}
+[class^="ri-"]::before,
+[class*=" ri-"]::before {
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+}
+
+/* icons used by kwebdoc (auto-extracted from remixicon 4.9.1) */
+.ri-add-line:before { font-family: remixicon; content: "\ea13"; }
+.ri-align-bottom:before { font-family: remixicon; content: "\ea24"; }
+.ri-align-center:before { font-family: remixicon; content: "\ea25"; }
+.ri-align-item-vertical-center-line:before { font-family: remixicon; content: "\f4c3"; }
+.ri-align-justify:before { font-family: remixicon; content: "\ea26"; }
+.ri-align-left:before { font-family: remixicon; content: "\ea27"; }
+.ri-align-right:before { font-family: remixicon; content: "\ea28"; }
+.ri-align-top:before { font-family: remixicon; content: "\ea29"; }
+.ri-arrow-down-s-line:before { font-family: remixicon; content: "\ea4e"; }
+.ri-arrow-go-back-line:before { font-family: remixicon; content: "\ea58"; }
+.ri-arrow-go-forward-line:before { font-family: remixicon; content: "\ea5a"; }
+.ri-arrow-left-s-line:before { font-family: remixicon; content: "\ea64"; }
+.ri-arrow-right-s-line:before { font-family: remixicon; content: "\ea6e"; }
+.ri-arrow-up-s-line:before { font-family: remixicon; content: "\ea78"; }
+.ri-aspect-ratio-line:before { font-family: remixicon; content: "\ea80"; }
+.ri-bold:before { font-family: remixicon; content: "\ead1"; }
+.ri-bring-forward:before { font-family: remixicon; content: "\eaf6"; }
+.ri-brush-line:before { font-family: remixicon; content: "\eb01"; }
+.ri-check-line:before { font-family: remixicon; content: "\eb7b"; }
+.ri-checkbox-blank-circle-fill:before { font-family: remixicon; content: "\eb7c"; }
+.ri-close-line:before { font-family: remixicon; content: "\eb99"; }
+.ri-crop-line:before { font-family: remixicon; content: "\ec02"; }
+.ri-cursor-line:before { font-family: remixicon; content: "\ec0a"; }
+.ri-delete-bin-line:before { font-family: remixicon; content: "\ec2a"; }
+.ri-delete-column:before { font-family: remixicon; content: "\ec2b"; }
+.ri-delete-row:before { font-family: remixicon; content: "\ec2c"; }
+.ri-drag-move-2-line:before { font-family: remixicon; content: "\ec60"; }
+.ri-eraser-line:before { font-family: remixicon; content: "\ec9f"; }
+.ri-expand-width-line:before { font-family: remixicon; content: "\f49d"; }
+.ri-file-download-line:before { font-family: remixicon; content: "\ecd9"; }
+.ri-file-line:before { font-family: remixicon; content: "\eceb"; }
+.ri-file-list-3-line:before { font-family: remixicon; content: "\ecef"; }
+.ri-file-reduce-line:before { font-family: remixicon; content: "\ed03"; }
+.ri-file-shield-2-line:before { font-family: remixicon; content: "\ed09"; }
+.ri-file-upload-line:before { font-family: remixicon; content: "\ed15"; }
+.ri-font-size:before { font-family: remixicon; content: "\ed8d"; }
+.ri-forbid-line:before { font-family: remixicon; content: "\ed95"; }
+.ri-image-add-line:before { font-family: remixicon; content: "\ee47"; }
+.ri-image-edit-line:before { font-family: remixicon; content: "\ee49"; }
+.ri-indent-decrease:before { font-family: remixicon; content: "\ee54"; }
+.ri-indent-increase:before { font-family: remixicon; content: "\ee55"; }
+.ri-insert-column-left:before { font-family: remixicon; content: "\ee61"; }
+.ri-insert-column-right:before { font-family: remixicon; content: "\ee62"; }
+.ri-insert-row-bottom:before { font-family: remixicon; content: "\ee63"; }
+.ri-insert-row-top:before { font-family: remixicon; content: "\ee64"; }
+.ri-italic:before { font-family: remixicon; content: "\ee6b"; }
+.ri-layout-bottom-line:before { font-family: remixicon; content: "\ee8b"; }
+.ri-layout-column-line:before { font-family: remixicon; content: "\ee8d"; }
+.ri-layout-grid-line:before { font-family: remixicon; content: "\ee90"; }
+.ri-layout-row-line:before { font-family: remixicon; content: "\ee9d"; }
+.ri-layout-top-line:before { font-family: remixicon; content: "\eea1"; }
+.ri-line-height:before { font-family: remixicon; content: "\eead"; }
+.ri-list-ordered:before { font-family: remixicon; content: "\eebb"; }
+.ri-list-unordered:before { font-family: remixicon; content: "\eebe"; }
+.ri-loop-left-line:before { font-family: remixicon; content: "\f33d"; }
+.ri-mark-pen-line:before { font-family: remixicon; content: "\ef1c"; }
+.ri-merge-cells-horizontal:before { font-family: remixicon; content: "\ef41"; }
+.ri-more-2-fill:before { font-family: remixicon; content: "\ef76"; }
+.ri-paint-fill:before { font-family: remixicon; content: "\efc2"; }
+.ri-refresh-line:before { font-family: remixicon; content: "\f064"; }
+.ri-save-line:before { font-family: remixicon; content: "\f0b3"; }
+.ri-search-line:before { font-family: remixicon; content: "\f0d1"; }
+.ri-send-backward:before { font-family: remixicon; content: "\f0d6"; }
+.ri-split-cells-horizontal:before { font-family: remixicon; content: "\f17a"; }
+.ri-square-fill:before { font-family: remixicon; content: "\f3db"; }
+.ri-strikethrough:before { font-family: remixicon; content: "\f1ab"; }
+.ri-text-wrap:before { font-family: remixicon; content: "\f200"; }
+.ri-underline:before { font-family: remixicon; content: "\f244"; }
+.ri-zoom-in-line:before { font-family: remixicon; content: "\f2db"; }
+.ri-zoom-out-line:before { font-family: remixicon; content: "\f2dd"; }

@@ -1,1 +1,46 @@
-#echo test
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    # 布局：本仓库 checkout 到 kwebdoc-vue/，引擎 checkout 到 kwebdoc-core/，
+    # 两者在 $GITHUB_WORKSPACE 下互为兄弟，与本地 kwebdoc-* 目录布局一致。
+    # 这样 packages/vue 的 file:../../../kwebdoc-core 与 demo 的 vite alias
+    # ../../../kwebdoc-core 在本地与 CI 中指向同一位置。
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: kwebdoc-vue
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Checkout core dependency
+        uses: actions/checkout@v4
+        with:
+          repository: chairui/kwebdoc-core
+          path: kwebdoc-core
+      - name: Build core
+        working-directory: kwebdoc-core
+        run: npm ci && npm run build
+      - name: Install root deps
+        working-directory: kwebdoc-vue
+        run: npm ci
+      - name: Build library
+        working-directory: kwebdoc-vue/packages/vue
+        run: npm ci && npm run build
+      - name: Build demo
+        working-directory: kwebdoc-vue/apps/demo-vue
+        run: npm ci && npm run build
+      - name: Regression tests
+        working-directory: kwebdoc-vue
+        run: |
+          # 使用项目锁定的 playwright-core CLI，确保 Chromium 版本精确匹配
+          node ./node_modules/playwright-core/cli.js install chromium
+          (cd apps/demo-vue && npm run dev &)
+          sleep 5
+          npm test

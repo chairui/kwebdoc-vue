@@ -1,0 +1,38 @@
+name: Publish to npm
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    # 与 ci.yml 相同的兄弟目录布局，保证 file:/vite alias 路径一致
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: kwebdoc-vue
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - name: Checkout core dependency
+        uses: actions/checkout@v4
+        with:
+          repository: chairui/kwebdoc-core
+          path: kwebdoc-core
+      - name: Build core
+        working-directory: kwebdoc-core
+        run: npm ci && npm run build
+      - name: Build library
+        working-directory: kwebdoc-vue/packages/vue
+        run: npm ci && npm run build
+      - name: Publish
+        working-directory: kwebdoc-vue/packages/vue
+        run: npm publish --access public --provenance --ignore-scripts
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

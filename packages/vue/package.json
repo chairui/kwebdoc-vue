@@ -1,0 +1,52 @@
+{
+  "name": "@kwebdoc/vue",
+  "version": "0.1.0",
+  "description": "Vue 3 editor UI for kwebdoc, powered by @kwebdoc/core",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@kwebdoc/core": ">=0.1.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@kwebdoc/core": "file:../../../kwebdoc-core",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "vue": "^3.5.0",
+    "vite": "^8.4.0",
+    "typescript": "^5.9.0",
+    "vue-tsc": "^3.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chairui/kwebdoc-vue.git"
+  },
+  "homepage": "https://github.com/chairui/kwebdoc-vue#readme",
+  "license": "MIT",
+  "author": {
+    "name": "chairui",
+    "email": "10525379@qq.com"
+  }
+}

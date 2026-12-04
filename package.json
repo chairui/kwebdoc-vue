@@ -1,0 +1,27 @@
+{
+  "name": "kwebdoc-vue-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vue 3 editor UI workspace for kwebdoc (library + demo + regression tests)",
+  "license": "MIT",
+  "author": {
+    "name": "chairui",
+    "email": "10525379@qq.com"
+  },
+  "scripts": {
+    "dev": "npm run dev --prefix apps/demo-vue",
+    "build:lib": "npm run build --prefix packages/vue",
+    "build:demo": "npm run build --prefix apps/demo-vue",
+    "build": "npm run build:lib && npm run build:demo",
+    "test": "bash tests/run-all.sh",
+    "test:superscript": "node tests/test-superscript-subscript.mjs",
+    "test:floating-scroll": "node tests/test-vue-floating-menu-scroll.mjs",
+    "changeset": "changeset",
+    "release": "npm run build:lib && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.0",
+    "jszip": "^3.10.2",
+    "playwright-core": "^1.65.1"
+  }
+}
