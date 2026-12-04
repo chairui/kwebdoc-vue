@@ -230,7 +230,6 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { LANDING_COPY, applyLang, detectLang, type Lang } from './landing-i18n'
-import { SAMPLE_URL } from './sample-doc.ts'
 
 // 发布信息集中维护：仓库或包名变化时只改这里。
 const GITHUB_URL = 'https://github.com/chairui/kwebdoc-core'
@@ -247,8 +246,9 @@ const FEATURE_IMAGES = [
 ]
 const ARCH_NAMES = ['@kwebdoc/core', '@kwebdoc/vue', '@kwebdoc/react']
 
-// 「只读模式查看文档」：直接用同域 sample.docx，编辑器内以 readOnly=1 打开。
-const readOnlyHref = `#/editor?documentUrl=${encodeURIComponent(SAMPLE_URL)}&readOnly=1`
+// 「只读模式查看文档」：与「打开示例」共用内存中的 sample.docx，仅追加 readOnly=1。
+// 不再走 documentUrl 远程下载链路：静态托管下大文件响应体可能长时间挂起。
+const readOnlyHref = '#/editor?sample=1&readOnly=1'
 
 const lang = ref<Lang>(detectLang())
 const t = computed(() => LANDING_COPY[lang.value])
