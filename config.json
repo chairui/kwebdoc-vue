@@ -1,0 +1,139 @@
+{
+  "_comment": "未列出的菜单默认可见且可用；visible=false 隐藏，enabled=false 置灰。readOnly=true 时文档不可编辑。documentUrl=要打开的 .docx 完整 URL；saveCallbackUrl=手动保存回调 URL（自动保存不触发）。",
+  "language": "zh-CN",
+  "readOnly": false,
+  "documentUrl": "",
+  "saveCallbackUrl": "",
+  "saveCallbackField": "file",
+  "saveCallbackCredentials": "same-origin",
+  "menus": {
+    "save": {
+      "visible": true,
+      "enabled": true
+    },
+    "import": {
+      "visible": true,
+      "enabled": true
+    },
+    "export": {
+      "visible": true,
+      "enabled": true
+    },
+    "undo": {
+      "visible": true,
+      "enabled": true
+    },
+    "redo": {
+      "visible": true,
+      "enabled": true
+    },
+    "format-painter": {
+      "visible": true,
+      "enabled": true
+    },
+    "clear-format": {
+      "visible": true,
+      "enabled": true
+    },
+    "font": {
+      "visible": true,
+      "enabled": true
+    },
+    "size": {
+      "visible": true,
+      "enabled": true
+    },
+    "fontsize-inc": {
+      "visible": true,
+      "enabled": true
+    },
+    "fontsize-dec": {
+      "visible": true,
+      "enabled": true
+    },
+    "bold": {
+      "visible": true,
+      "enabled": true
+    },
+    "italic": {
+      "visible": true,
+      "enabled": true
+    },
+    "underline": {
+      "visible": true,
+      "enabled": true
+    },
+    "strike": {
+      "visible": true,
+      "enabled": true
+    },
+    "highlight": {
+      "visible": true,
+      "enabled": true
+    },
+    "color": {
+      "visible": true,
+      "enabled": true
+    },
+    "heading": {
+      "visible": true,
+      "enabled": true
+    },
+    "bullet": {
+      "visible": true,
+      "enabled": true
+    },
+    "numbering": {
+      "visible": true,
+      "enabled": true
+    },
+    "spacing": {
+      "visible": true,
+      "enabled": true
+    },
+    "align": {
+      "visible": true,
+      "enabled": true
+    },
+    "indent-inc": {
+      "visible": true,
+      "enabled": true
+    },
+    "indent-dec": {
+      "visible": true,
+      "enabled": true
+    },
+    "image": {
+      "visible": true,
+      "enabled": true
+    },
+    "table": {
+      "visible": true,
+      "enabled": true
+    },
+    "find": {
+      "visible": true,
+      "enabled": true
+    },
+    "pagesetup": {
+      "visible": true,
+      "enabled": true
+    },
+    "outline": {
+      "visible": true,
+      "enabled": true
+    },
+    "zoom-in": {
+      "visible": true,
+      "enabled": true
+    },
+    "zoom-out": {
+      "visible": true,
+      "enabled": true
+    },
+    "more": {
+      "visible": true,
+      "enabled": true
+    }
+  }
+}

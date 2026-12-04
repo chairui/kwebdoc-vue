@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免责声明 / Disclaimer · kwebdoc</title>
+<style>
+  :root {
+    --brand: #2563eb;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --bg: #f6f8fc;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--brand); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px 64px; }
+  .top {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding: 24px 0 8px;
+  }
+  .brand { font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
+  .brand span { font-weight: 400; color: var(--muted); }
+  .lang-switch {
+    display: inline-flex; padding: 3px; border: 1px solid var(--line);
+    border-radius: 999px; background: var(--card);
+  }
+  .lang-switch button {
+    border: 0; background: transparent; color: var(--muted); cursor: pointer;
+    font: inherit; font-size: 13px; font-weight: 600;
+    padding: 6px 16px; border-radius: 999px;
+  }
+  .lang-switch button.active { background: var(--brand); color: #fff; }
+  .back { font-size: 13px; font-weight: 600; }
+  main {
+    margin-top: 24px; padding: 40px 44px 36px;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 18px; box-shadow: 0 12px 40px rgba(15, 23, 42, .06);
+  }
+  .eyebrow {
+    color: var(--brand); font-size: 12px; font-weight: 700;
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  h1 { margin: 8px 0 4px; font-size: 30px; letter-spacing: -.02em; }
+  .meta { margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+  .callout {
+    margin: 0 0 32px; padding: 16px 18px;
+    border: 1px solid #fcd9a8; border-left: 4px solid #f59e0b;
+    border-radius: 10px; background: #fffbeb;
+  }
+  .callout strong { display: block; margin-bottom: 4px; font-size: 14px; }
+  .callout p { margin: 0; font-size: 14px; }
+  h2 { margin: 30px 0 8px; font-size: 17px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  .note { color: var(--muted); font-size: 13px; }
+  .hidden { display: none; }
+  footer {
+    margin-top: 24px; text-align: center; color: var(--muted); font-size: 13px;
+  }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    main { padding: 28px 22px; }
+    h1 { font-size: 25px; }
+    .wrap { padding: 0 16px 48px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="./#/">kweb<span>doc</span></a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="zh" class="active">中文</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <p class="back"><a href="./#/">← 返回宣传页 / Back to the landing page</a></p>
+
+  <main>
+    <div class="eyebrow">Legal · kwebdoc</div>
+    <h1 id="title">免责声明</h1>
+    <p class="meta" id="meta">最后更新：2026-11-30 · 本声明提供中英文两个版本，翻译产生歧义时以中文版为准，并结合 MIT License 理解。</p>
+
+    <div class="callout" id="callout">
+      <strong>重点提示 · 商业项目使用</strong>
+      <p>本软件允许用于商业项目，但使用者须自行评估、充分测试、自行备份并承担全部风险。因商业项目使用引起的任何损失，作者与贡献者概不承担责任。</p>
+    </div>
+
+    <!-- 中文版 -->
+    <section id="sec-zh">
+      <h2>1. 适用范围</h2>
+      <p>本声明适用于 kwebdoc 项目的全部内容，包括但不限于 <code>@kwebdoc/core</code>、<code>@kwebdoc/vue</code>、<code>@kwebdoc/react</code> 的源代码、构建产物、文档、示例文件与演示站点（以下统称「本软件」）。下载、安装、引用、修改、部署或以任何方式使用本软件，即视为您已阅读、理解并接受本声明。</p>
+
+      <h2>2. 按「现状」提供，不作任何担保</h2>
+      <p>本软件依据 <a href="https://github.com/chairui/kwebdoc-core/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a> 以「现状」（AS IS）提供。作者与贡献者不提供任何明示或暗示的保证，包括但不限于：适销性、特定用途适用性、不侵权、功能完整性与正确性、持续可用性、与 Microsoft Word / OOXML 或其他文档格式的完全兼容、与特定浏览器或运行环境的兼容，以及数据不丢失、不损坏的保证。文档解析、排版、渲染与 docx 导入导出的结果可能因输入文件、字体、浏览器与运行环境差异而不同，使用者应自行核验。</p>
+
+      <h2>3. 商业项目使用与责任豁免</h2>
+      <p>本软件允许在商业项目中使用，但<strong>使用者须自行评估适用性、完成充分测试、自行做好数据备份与容灾，并自行承担全部风险</strong>。对于因将本软件用于商业项目（或任何生产、经营、对外提供服务场景）而引起的任何损失或责任，作者与贡献者<strong>概不承担</strong>，包括但不限于：</p>
+      <ul>
+        <li>数据丢失、损坏、泄露或文档内容错乱；</li>
+        <li>文档解析、转换、排版、渲染错误导致的交付物瑕疵或返工；</li>
+        <li>业务中断、系统停机、工期延误、收入或利润损失、商誉损失；</li>
+        <li>第三方索赔、知识产权纠纷、合规或监管责任；</li>
+        <li>任何直接、间接、附带、特殊、惩罚性或后果性损害。</li>
+      </ul>
+      <p>上述豁免在作者或贡献者已被告知可能发生此类损失时同样适用，并在适用法律允许的最大范围内生效。部分司法辖区不允许排除某些默示保证或限制某些责任，此时以适用法律为准。</p>
+
+      <h2>4. AI 辅助生成与无服务承诺</h2>
+      <p>本项目由 AI 辅助生成与迭代，虽经人工需求定义、方案选择、代码 review 与回归验证，仍可能存在未被发现的缺陷。本软件为开源项目，按 MIT License 免费提供，<strong>不构成任何形式的技术支持、服务水平协议（SLA）、维护承诺、上线保障或商业授权背书</strong>；issue、PR、star 与自愿打赏／赞助均不构成技术支持或服务承诺。</p>
+
+      <h2>5. 第三方依赖与运行环境</h2>
+      <p>本软件依赖 JSZip 等第三方开源组件及浏览器提供的 DOM / Canvas / SVG 能力。第三方组件的行为、安全漏洞、许可变更，以及浏览器差异、字体缺失、运行环境故障所导致的问题，作者与贡献者不承担责任。</p>
+
+      <h2>6. 与 MIT License 的关系</h2>
+      <p>本声明是对 MIT License 中「按现状提供、不承担任何责任」条款的强调与说明，<strong>不授予任何额外权利，也不限制 MIT License 已授予的权利</strong>。若本声明与 MIT License 条款存在冲突，以 MIT License 为准。</p>
+
+      <h2>7. 联系</h2>
+      <p>如对本声明有疑问，可通过 <a href="mailto:10525379@qq.com">10525379@qq.com</a> 与作者联系；联系本身不构成任何支持义务。</p>
+      <p class="note">完整 Markdown 版见 <a href="https://github.com/chairui/kwebdoc-core/blob/main/DISCLAIMER.md" target="_blank" rel="noopener noreferrer">kwebdoc-core / DISCLAIMER.md</a>。</p>
+    </section>
+
+    <!-- English version -->
+    <section id="sec-en" class="hidden">
+      <h2>1. Scope</h2>
+      <p>This disclaimer applies to all content of the kwebdoc project, including but not limited to the source code, build artifacts, documentation, sample files and demo sites of <code>@kwebdoc/core</code>, <code>@kwebdoc/vue</code> and <code>@kwebdoc/react</code> (collectively, the "Software"). By downloading, installing, referencing, modifying, deploying or otherwise using the Software, you are deemed to have read, understood and accepted this disclaimer.</p>
+
+      <h2>2. Provided "AS IS", Without Warranty</h2>
+      <p>The Software is provided "AS IS" under the <a href="https://github.com/chairui/kwebdoc-core/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>. The authors and contributors make no warranties of any kind, express or implied, including but not limited to merchantability, fitness for a particular purpose, non-infringement, completeness or correctness of functionality, continuous availability, full compatibility with Microsoft Word / OOXML or other document formats, compatibility with any particular browser or runtime, and any guarantee that data will not be lost or corrupted. Document parsing, layout, rendering and DOCX import/export results may vary with input files, fonts, browsers and runtime environments; users must verify the results themselves.</p>
+
+      <h2>3. Commercial Use and Limitation of Liability</h2>
+      <p>The Software may be used in commercial projects, <strong>provided that users evaluate its suitability, perform adequate testing, maintain their own backups and disaster recovery, and assume all risks themselves</strong>. The authors and contributors shall <strong>not be liable</strong> for any loss or liability arising from the use of the Software in commercial projects (or in any production, business or service-providing context), including but not limited to:</p>
+      <ul>
+        <li>loss, corruption, leakage or scrambling of data or document content;</li>
+        <li>defective deliverables or rework caused by errors in document parsing, conversion, layout or rendering;</li>
+        <li>business interruption, system downtime, schedule delays, loss of revenue or profits, or loss of goodwill;</li>
+        <li>third-party claims, intellectual property disputes, compliance or regulatory liabilities;</li>
+        <li>any direct, indirect, incidental, special, punitive or consequential damages.</li>
+      </ul>
+      <p>This exclusion applies even if the authors or contributors have been advised of the possibility of such damages, and to the maximum extent permitted by applicable law. Some jurisdictions do not allow the exclusion of certain implied warranties or the limitation of certain liabilities; in such cases, applicable law governs.</p>
+
+      <h2>4. AI-Assisted Development and No Service Commitment</h2>
+      <p>This project is AI-assisted and iteratively generated. Although it has undergone human requirement definition, solution selection, code review and regression testing, undiscovered defects may still exist. The Software is open source and provided free of charge under the MIT License, and <strong>does not constitute technical support, a service level agreement (SLA), a maintenance commitment, a production-readiness guarantee, or any commercial endorsement of any kind</strong>. Issues, pull requests, stars and voluntary donations/sponsorship do not create any technical support or service obligation.</p>
+
+      <h2>5. Third-Party Dependencies and Runtime Environment</h2>
+      <p>The Software relies on third-party open source components such as JSZip and on DOM / Canvas / SVG capabilities provided by the browser. The authors and contributors are not responsible for the behavior, security vulnerabilities or license changes of third-party components, nor for issues caused by browser differences, missing fonts or runtime failures.</p>
+
+      <h2>6. Relationship to the MIT License</h2>
+      <p>This disclaimer emphasizes and clarifies the "AS IS" and limitation-of-liability provisions of the MIT License. It <strong>grants no additional rights and does not restrict any rights already granted by the MIT License</strong>. In the event of a conflict between this disclaimer and the MIT License, the MIT License shall prevail.</p>
+
+      <h2>7. Contact</h2>
+      <p>Questions regarding this disclaimer may be directed to the author at <a href="mailto:10525379@qq.com">10525379@qq.com</a>; contacting the author does not create any support obligation.</p>
+      <p class="note">Full Markdown version: <a href="https://github.com/chairui/kwebdoc-core/blob/main/DISCLAIMER.md" target="_blank" rel="noopener noreferrer">kwebdoc-core / DISCLAIMER.md</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="./#/">kwebdoc</a> · © 2026 · MIT License ·
+    <a href="https://github.com/chairui/kwebdoc-core/blob/main/DISCLAIMER.md" target="_blank" rel="noopener noreferrer">DISCLAIMER.md</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var COPY = {
+    zh: {
+      title: '免责声明',
+      meta: '最后更新：2026-11-30 · 本声明提供中英文两个版本，翻译产生歧义时以中文版为准，并结合 MIT License 理解。',
+      calloutTitle: '重点提示 · 商业项目使用',
+      calloutBody: '本软件允许用于商业项目，但使用者须自行评估、充分测试、自行备份并承担全部风险。因商业项目使用引起的任何损失，作者与贡献者概不承担责任。'
+    },
+    en: {
+      title: 'Disclaimer',
+      meta: 'Last updated: 2026-11-30 · This disclaimer is provided in both Chinese and English. In the event of any discrepancy arising from translation, the Chinese version shall prevail, read together with the MIT License.',
+      calloutTitle: 'Key notice · Commercial use',
+      calloutBody: 'The Software may be used in commercial projects, but users must evaluate its suitability, test it adequately, keep their own backups and assume all risks. The authors and contributors are not liable for any loss arising from commercial use.'
+    }
+  }
+
+  function initialLang() {
+    var p = new URLSearchParams(window.location.search).get('lang')
+    if (p === 'zh' || p === 'en') return p
+    try {
+      var saved = window.localStorage.getItem('kw-landing-lang')
+      if (saved === 'zh' || saved === 'en') return saved
+    } catch (e) { /* storage unavailable */ }
+    return (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'
+  }
+
+  function apply(lang, persist) {
+    var c = COPY[lang]
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en'
+    document.getElementById('title').textContent = c.title
+    document.getElementById('meta').textContent = c.meta
+    document.querySelector('#callout strong').textContent = c.calloutTitle
+    document.querySelector('#callout p').textContent = c.calloutBody
+    document.getElementById('sec-zh').classList.toggle('hidden', lang !== 'zh')
+    document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en')
+    var buttons = document.querySelectorAll('.lang-switch button')
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].classList.toggle('active', buttons[i].getAttribute('data-lang') === lang)
+      buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-lang') === lang ? 'true' : 'false')
+    }
+    document.title = c.title + ' / Disclaimer · kwebdoc'
+    if (persist) {
+      try { window.localStorage.setItem('kw-landing-lang', lang) } catch (e) { /* ignore */ }
+      var url = new URL(window.location.href)
+      url.searchParams.set('lang', lang)
+      window.history.replaceState(null, '', url)
+    }
+  }
+
+  var lang = initialLang()
+  apply(lang, false)
+  var buttons = document.querySelectorAll('.lang-switch button')
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () {
+      lang = this.getAttribute('data-lang')
+      apply(lang, true)
+    })
+  }
+})()
+</script>
+</body>
+</html>
