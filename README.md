@@ -2,6 +2,8 @@
 
 `@kwebdoc/vue` 的独立仓库：Vue 3 编辑器 UI 库 + 演示站 + 回归测试。
 
+**在线 Demo**：[https://chairui.github.io/kwebdoc-vue/](https://chairui.github.io/kwebdoc-vue/)（静态站点，无需后台）
+
 ## 目录结构
 
 ```
