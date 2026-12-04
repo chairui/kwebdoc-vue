@@ -30,7 +30,10 @@ function startupBanner() {
 }
 
 // demo-vue 演示站。core 通过 npm link / file: 从相邻仓库解析（见 packages/vue/package.json）。
-export default defineConfig({
+// build 用相对 base（'./'），产物可直接部署到任意子路径（如 GitHub Pages 的 /kwebdoc-vue/）；
+// dev 仍需根路径，保持 5180 本地测试与预览地址不变。
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? './' : '/',
   root: fileURLToPath(new URL('.', import.meta.url)),
   plugins: [vue(), startupBanner()],
   resolve: {
@@ -48,4 +51,4 @@ export default defineConfig({
     fs: { allow: [fileURLToPath(new URL('../../../', import.meta.url)), fileURLToPath(new URL('../../', import.meta.url))] },
   },
   build: { outDir: fileURLToPath(new URL('../../dist', import.meta.url)), emptyOutDir: true },
-})
+}))
