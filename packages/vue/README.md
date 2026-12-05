@@ -1,3 +1,5 @@
+<p align="center"><b>简体中文</b> · <a href="https://github.com/chairui/kwebdoc-vue/blob/main/packages/vue/README.en.md">English</a></p>
+
 # @kwebdoc/vue
 
 基于 [`@kwebdoc/core`](https://github.com/chairui/kwebdoc-core) 的 Vue 3 编辑器组件。9 个子组件通过 `provide/inject` 共享实例状态，支持多实例共存。

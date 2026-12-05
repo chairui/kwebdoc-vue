@@ -1,3 +1,5 @@
+<p align="center"><b>简体中文</b> · <a href="https://github.com/chairui/kwebdoc-vue/blob/main/README.en.md">English</a></p>
+
 # kwebdoc-vue
 
 `@kwebdoc/vue` 的独立仓库：Vue 3 编辑器 UI 库 + 演示站 + 回归测试。
